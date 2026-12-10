@@ -1,0 +1,1386 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Andrea Guadalupe Castro Gomez | Portafolio Profesional</title>
+
+    <meta name="description" content="Portafolio profesional de Andrea Guadalupe Castro Gomez, estudiante de Ingeniería en Sistemas Computacionales, interesada en redes, ciberseguridad e informática forense.">
+
+    <!-- TIPOGRAFÍAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ICONOS FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- ESTILOS DE FORMACIÓN, IDIOMAS, CONTACTO Y HABILIDADES -->
+    <style>
+        /* ICONOS DE HABILIDADES */
+
+        .skill-card-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .skill-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #EEF3F8;
+            color: #233F5B;
+            border-radius: 12px;
+            font-size: 21px;
+            transition: all 0.3s ease;
+        }
+
+        .skill-card:hover .skill-icon {
+            background: #233F5B;
+            color: #FFFFFF;
+            transform: scale(1.08);
+        }
+
+        .skill-card-header h3 {
+            margin: 0;
+        }
+
+        /* FORMACIÓN ACADÉMICA */
+
+        .education-container {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+            align-items: stretch;
+        }
+
+        .education-card {
+            position: relative;
+            background: #FFFFFF;
+            border: 1px solid #DCE3EA;
+            border-top: 4px solid #233F5B;
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 8px 24px rgba(20, 40, 63, 0.07);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+
+        .education-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(20, 40, 63, 0.12);
+        }
+
+        .education-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .education-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #EEF3F8;
+            color: #233F5B;
+            border-radius: 12px;
+            font-size: 23px;
+        }
+
+        .education-date {
+            display: inline-block;
+            background: #EEF3F8;
+            color: #233F5B;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .education-card h3 {
+            color: #14283F;
+            font-size: 19px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        .education-card h4 {
+            color: #6686A5;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: 17px;
+        }
+
+        .education-card p {
+            color: #596574;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .education-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .education-card strong {
+            color: #233F5B;
+        }
+
+        /* SECCIÓN DE IDIOMAS */
+
+        .language-container {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .language-card {
+            background: #FFFFFF;
+            border: 1px solid #DCE3EA;
+            border-top: 4px solid #233F5B;
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 8px 24px rgba(20, 40, 63, 0.07);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .language-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(20, 40, 63, 0.12);
+        }
+
+        .language-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .language-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #EEF3F8;
+            color: #233F5B;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .language-level {
+            background: #EEF3F8;
+            color: #233F5B;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .language-card h3 {
+            color: #14283F;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .language-card p {
+            color: #596574;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .language-progress {
+            width: 100%;
+            height: 7px;
+            background: #E2E8EF;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .language-progress-fill {
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .language-progress-fill.spanish {
+            width: 100%;
+            background: #233F5B;
+        }
+
+        .language-progress-fill.english {
+            width: 60%;
+            background: #6686A5;
+        }
+
+        /* INFORMACIÓN DE CONTACTO CON ICONOS */
+
+        .contact-description {
+            color: #596574;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 15px 0 25px;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 14px;
+            background: #FFFFFF;
+            border: 1px solid #DCE3EA;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-detail:hover {
+            transform: translateX(5px);
+            box-shadow: 0 6px 18px rgba(20, 40, 63, 0.08);
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            min-width: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #EEF3F8;
+            color: #233F5B;
+            border-radius: 12px;
+            font-size: 18px;
+        }
+
+        .contact-detail h4 {
+            color: #14283F;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .contact-detail p,
+        .contact-detail a {
+            color: #596574;
+            font-size: 13px;
+            line-height: 1.6;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-detail a:hover {
+            color: #233F5B;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .education-container {
+                grid-template-columns: 1fr;
+            }
+
+            .education-card {
+                padding: 24px;
+            }
+
+            .language-container {
+                grid-template-columns: 1fr;
+            }
+
+            .language-card {
+                padding: 24px;
+            }
+
+            .contact-detail {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                Andrea Castro
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#formacion">Formación</a></li>
+                <li><a href="#idiomas">Idiomas</a></li>
+                <li><a href="#objetivos">Objetivos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio" class="hero section">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">PORTAFOLIO PROFESIONAL</p>
+
+            <h1>
+                Andrea Guadalupe
+                <span>Castro Gomez</span>
+            </h1>
+
+            <h2>Estudiante de Ingeniería en Sistemas Computacionales</h2>
+
+            <p>
+                Interesada en el área
+                de redes, administración de sistemas, ciberseguridad
+                e informática forense. Busco continuar desarrollando
+                mis conocimientos y habilidades mediante experiencias
+                académicas y profesionales.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#proyectos" class="btn btn-primary">
+                    Ver proyectos
+                </a>
+
+                <a href="#contacto" class="btn btn-secondary">
+                    Contactarme
+                </a>
+
+                <!-- BOTÓN PARA DESCARGAR CV -->
+                <a href="assets/docs/CV_Andrea_Castro.pdf"
+                   class="btn btn-secondary"
+                   download="CV_Andrea_Castro.pdf">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+                    Descargar CV
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="assets/img/andrea.jpg"
+                 alt="Fotografía profesional de Andrea Castro">
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Sobre mí</h2>
+
+            <p class="section-description">
+                Conoce un poco más sobre mi formación e intereses profesionales.
+            </p>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>¿Quién soy?</h3>
+
+                    <p>
+                        Soy estudiante de séptimo semestre de Ingeniería
+                        en Sistemas Computacionales en el Instituto
+                        Tecnológico Superior de Irapuato (ITESI).
+                    </p>
+
+                    <p>
+                        Me interesa especialmente el área de redes
+                        y seguridad informática. Durante mi formación
+                        académica he trabajado con configuración de
+                        routers y switches, direccionamiento IP,
+                        monitoreo de redes y administración básica
+                        de servicios en Ubuntu Server.
+                    </p>
+
+                    <p>
+                        También he desarrollado proyectos relacionados
+                        con bases de datos, desarrollo web y videojuegos,
+                        los cuales me han permitido conocer diferentes
+                        herramientas y fortalecer mis habilidades.
+                    </p>
+
+                    <p>
+                        Me considero una persona responsable, organizada
+                        y comprometida con mi aprendizaje. Me gusta
+                        investigar, resolver problemas y adquirir nuevos
+                        conocimientos.
+                    </p>
+
+                </div>
+
+                <div class="about-details">
+
+                    <div class="detail-item">
+                        <h4>Institución</h4>
+                        <p>Instituto Tecnológico Superior de Irapuato</p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h4>Carrera</h4>
+                        <p>Ingeniería en Sistemas Computacionales</p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h4>Semestre</h4>
+                        <p>Séptimo semestre</p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h4>Ubicación</h4>
+                        <p>Irapuato, Guanajuato, México</p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h4>Fecha estimada de egreso</h4>
+                        <p>Diciembre de 2027</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN PROYECTOS -->
+    <section id="proyectos" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Mis proyectos</h2>
+
+            <p class="section-description">
+                Algunos de los proyectos y prácticas que he realizado
+                durante mi formación académica.
+            </p>
+
+            <div class="project-categories">
+
+                <span>Redes y servidores</span>
+                <span>Desarrollo web</span>
+                <span>Máquinas virtuales</span>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROYECTO 1: COFFEE WEB -->
+                <article class="project-card reveal">
+
+                    <img src="assets/img/brewsite.jpg"
+                         alt="Página web del proyecto Coffee Web">
+
+                    <div class="project-info">
+
+                        <h3>Brewsite</h3>
+
+                        <p>
+                            Desarrollo de una propuesta de sitio web
+                            para la cafetería del ITESI, enfocada en
+                            facilitar la consulta de información y
+                            mejorar la experiencia de los estudiantes.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Documentación</span>
+                        </div>
+
+                        <button class="project-button"
+                                onclick="openModal('project-modal')">
+                            Ver detalles
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 2: CONFIGURACIÓN DE REDES -->
+                <article class="project-card reveal">
+
+                    <img src="assets/img/redes.jpg"
+                         alt="Prácticas de configuración de redes">
+
+                    <div class="project-info">
+
+                        <h3>Configuración de redes</h3>
+
+                        <p>
+                            Realización de prácticas académicas de
+                            redes utilizando Cisco Packet Tracer,
+                            trabajando con routers, switches y
+                            direccionamiento IP.
+                        </p>
+
+                        <div class="tags">
+                            <span>Cisco Packet Tracer</span>
+                            <span>Routers</span>
+                            <span>Switches</span>
+                            <span>IP</span>
+                        </div>
+
+                        <button class="project-button"
+                                onclick="openModal('redes-modal')">
+                            Ver detalles
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 3: MÁQUINAS VIRTUALES -->
+                <article class="project-card reveal">
+
+                    <img src="assets/img/maquinasv.jpg"
+                         alt="Prácticas académicas con máquinas virtuales">
+
+                    <div class="project-info">
+
+                        <h3>Prácticas con máquinas virtuales</h3>
+
+                        <p>
+                            Realización de prácticas académicas
+                            utilizando máquinas virtuales para
+                            trabajar con sistemas operativos,
+                            administrar servicios y reforzar
+                            conocimientos de redes y sistemas.
+                        </p>
+
+                        <div class="tags">
+                            <span>Máquinas virtuales</span>
+                            <span>Ubuntu Server</span>
+                            <span>Windows Server</span>
+                        </div>
+
+                        <button class="project-button"
+                                onclick="openModal('virtuales-modal')">
+                            Ver detalles
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 4: VIDEOJUEGO 2D -->
+                <article class="project-card reveal">
+
+                    <img src="assets/img/juego.jpg"
+                         alt="Proyecto académico de videojuego 2D">
+
+                    <div class="project-info">
+
+                        <h3>Videojuego 2D</h3>
+
+                        <p>
+                            Desarrollo de un videojuego utilizando
+                            Godot, trabajando con escenas, personajes,
+                            movimiento e interacción dentro del juego.
+                        </p>
+
+                        <div class="tags">
+                            <span>Godot</span>
+                            <span>Videojuegos</span>
+                            <span>Lógica de programación</span>
+                        </div>
+
+                        <button class="project-button"
+                                onclick="openModal('videojuego-modal')">
+                            Ver detalles
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN HABILIDADES -->
+    <section id="habilidades" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Habilidades</h2>
+
+            <p class="section-description">
+                Conocimientos técnicos y habilidades desarrolladas
+                durante mi formación académica.
+            </p>
+
+            <div class="skills-grid">
+
+                <!-- REDES -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3>Redes y comunicaciones</h3>
+                    </div>
+
+                    <ul>
+                        <li>Configuración básica de routers y switches.</li>
+                        <li>Direccionamiento IP y subnetting.</li>
+                        <li>Prácticas en Cisco Packet Tracer.</li>
+                        <li>Monitoreo de redes con PRTG.</li>
+                    </ul>
+
+                </div>
+
+                <!-- SISTEMAS OPERATIVOS -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-linux"></i>
+                        </div>
+                        <h3>Sistemas operativos</h3>
+                    </div>
+
+                    <ul>
+                        <li>Windows.</li>
+                        <li>Linux y Ubuntu.</li>
+                        <li>Administración básica de Ubuntu Server.</li>
+                        <li>Creación y administración de usuarios.</li>
+                        <li>Activación de servicios SFTP.</li>
+                    </ul>
+
+                </div>
+
+                <!-- BASES DE DATOS -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>Bases de datos</h3>
+                    </div>
+
+                    <ul>
+                        <li>SQL Server.</li>
+                        <li>Creación de tablas y relaciones.</li>
+                        <li>Consultas SQL.</li>
+                        <li>Procedimientos almacenados.</li>
+                        <li>Triggers.</li>
+                    </ul>
+
+                </div>
+
+                <!-- DESARROLLO -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Desarrollo y programación</h3>
+                    </div>
+
+                    <ul>
+                        <li>HTML.</li>
+                        <li>CSS.</li>
+                        <li>JavaScript.</li>
+                        <li>C#.</li>
+                        <li>Desarrollo de videojuegos con Godot.</li>
+                    </ul>
+
+                </div>
+
+                <!-- HERRAMIENTAS -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Herramientas tecnológicas</h3>
+                    </div>
+
+                    <ul>
+                        <li>Cisco Packet Tracer.</li>
+                        <li>PRTG.</li>
+                        <li>Visual Studio.</li>
+                        <li>SQL Server Management Studio.</li>
+                        <li>MPLAB y Proteus.</li>
+                    </ul>
+
+                </div>
+
+                <!-- HABILIDADES PERSONALES -->
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3>Habilidades personales</h3>
+                    </div>
+
+                    <ul>
+                        <li>Trabajo en equipo.</li>
+                        <li>Responsabilidad.</li>
+                        <li>Organización.</li>
+                        <li>Puntualidad.</li>
+                        <li>Resolución de problemas.</li>
+                        <li>Disposición para aprender.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN FORMACIÓN ACADÉMICA -->
+    <section id="formacion" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Formación académica</h2>
+
+            <p class="section-description">
+                Mi trayectoria educativa y formación complementaria.
+            </p>
+
+            <div class="education-container">
+
+                <div class="education-card">
+
+                    <div class="education-card-header">
+
+                        <div class="education-icon">
+                            &#127891;
+                        </div>
+
+                        <span class="education-date">Actualidad</span>
+
+                    </div>
+
+                    <h3>Ingeniería en Sistemas Computacionales</h3>
+
+                    <h4>
+                        Instituto Tecnológico Superior de Irapuato (ITESI)
+                    </h4>
+
+                    <p>
+                        Actualmente curso el séptimo semestre de la
+                        carrera de Ingeniería en Sistemas Computacionales.
+                        Mi formación incluye áreas de redes, bases de
+                        datos, programación, sistemas operativos y
+                        seguridad informática.
+                    </p>
+
+                    <p>
+                        <strong>Fecha estimada de egreso:</strong>
+                        Diciembre de 2027.
+                    </p>
+
+                </div>
+
+                <div class="education-card">
+
+                    <div class="education-card-header">
+
+                        <div class="education-icon">
+                            &#128737;
+                        </div>
+
+                        <span class="education-date">En curso</span>
+
+                    </div>
+
+                    <h3>Curso de Cisco relacionado con ciberseguridad</h3>
+
+                    <h4>Formación complementaria</h4>
+
+                    <p>
+                        Actualmente me encuentro realizando un curso
+                        de Cisco relacionado con el área de
+                        ciberseguridad, con el propósito de ampliar
+                        mis conocimientos sobre seguridad informática.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN IDIOMAS -->
+    <section id="idiomas" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Idiomas</h2>
+
+            <p class="section-description">
+                Competencias lingüísticas que forman parte de mi
+                desarrollo académico y profesional.
+            </p>
+
+            <div class="language-container">
+
+                <div class="language-card">
+
+                    <div class="language-header">
+
+                        <div class="language-icon">ES</div>
+
+                        <span class="language-level">Nativo</span>
+
+                    </div>
+
+                    <h3>Español</h3>
+
+                    <p>
+                        Idioma nativo. Comunicación oral y escrita.
+                    </p>
+
+                    <div class="language-progress">
+                        <div class="language-progress-fill spanish"></div>
+                    </div>
+
+                </div>
+
+                <div class="language-card">
+
+                    <div class="language-header">
+
+                        <div class="language-icon">EN</div>
+
+                        <span class="language-level">Intermedio</span>
+
+                    </div>
+
+                    <h3>Inglés</h3>
+
+                    <p>
+                        Nivel intermedio. En proceso de fortalecimiento
+                        de habilidades de comunicación y comprensión.
+                    </p>
+
+                    <div class="language-progress">
+                        <div class="language-progress-fill english"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN OBJETIVOS PROFESIONALES -->
+    <section id="objetivos" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Objetivos profesionales</h2>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>Mi desarrollo profesional</h3>
+
+                    <p>
+                        Mi objetivo a corto plazo es realizar mis
+                        residencias profesionales en el área de redes
+                        o tecnologías de la información, donde pueda
+                        aplicar los conocimientos adquiridos durante
+                        mi formación académica y continuar aprendiendo
+                        en un entorno profesional.
+                    </p>
+
+                    <p>
+                        A largo plazo, me interesa desarrollarme en
+                        el ámbito de la ciberseguridad, informática
+                        forense y delitos cibernéticos, con la meta
+                        de poder trabajar en una institución de
+                        procuración de justicia, como la Fiscalía,
+                        desempeñándome en el área de peritaje
+                        informático.
+                    </p>
+
+                    <p>
+                        Me gustaría seguir fortaleciendo mis
+                        conocimientos técnicos y adquirir experiencia
+                        que me permita contribuir a la investigación
+                        y análisis de incidentes relacionados con
+                        sistemas y tecnologías de información.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Contacto</h2>
+
+            <p class="section-description">
+                Estoy interesada en oportunidades de residencias
+                profesionales y experiencias que contribuyan
+                a mi desarrollo profesional.
+            </p>
+
+            <div class="contact-container">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="contact-info">
+
+                    <h3>Información de contacto</h3>
+
+                    <p class="contact-description">
+                        Estoy disponible para recibir propuestas de
+                        residencias profesionales y oportunidades de
+                        desarrollo en el área de tecnologías de la
+                        información.
+                    </p>
+
+                    <!-- CORREO -->
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h4>Correo electrónico</h4>
+                            <a href="mailto:ac977563@gmail.com">
+                                ac977563@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- TELÉFONO -->
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h4>Teléfono</h4>
+                            <a href="tel:+524622708332">
+                                462 270 8332
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- UBICACIÓN -->
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Irapuato, Guanajuato, México</p>
+                        </div>
+
+                    </div>
+
+                    <!-- DISPONIBILIDAD -->
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <div>
+                            <h4>Disponibilidad</h4>
+                            <p>Interés en residencias profesionales</p>
+                        </div>
+
+                    </div>
+
+                    <!-- ÁREAS DE INTERÉS -->
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <div>
+                            <h4>Áreas de interés</h4>
+                            <p>Redes, sistemas y ciberseguridad</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- FORMULARIO DE CONTACTO -->
+                <form id="contact-form" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text"
+                               id="nombre"
+                               name="nombre"
+                               placeholder="Escribe tu nombre"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email"
+                               id="correo"
+                               name="correo"
+                               placeholder="Escribe tu correo"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje"
+                                  name="mensaje"
+                                  rows="5"
+                                  placeholder="Escribe tu mensaje"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VENTANA 1: COFFEE WEB -->
+    <div id="project-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal"
+                    onclick="closeModal('project-modal')"
+                    aria-label="Cerrar ventana">
+                &times;
+            </button>
+
+            <h2>Proyecto Coffee Web</h2>
+
+            <p>
+                Desarrollo de una propuesta de sitio web para la
+                cafetería del Instituto Tecnológico Superior de
+                Irapuato, como parte de un proyecto académico.
+            </p>
+
+            <h3>Objetivo del proyecto</h3>
+
+            <p>
+                Diseñar una plataforma que permita a los estudiantes
+                consultar información de la cafetería y facilitar
+                el proceso de compra mediante pedidos anticipados
+                y recolección en el establecimiento.
+            </p>
+
+            <h3>Actividades realizadas</h3>
+
+            <ul>
+                <li>Participación en el diseño de la propuesta web.</li>
+                <li>Elaboración de documentación del proyecto.</li>
+                <li>Organización de la información del sitio.</li>
+                <li>Trabajo colaborativo en un equipo de tres integrantes.</li>
+                <li>Participación en el desarrollo de la propuesta.</li>
+            </ul>
+
+            <h3>Herramientas utilizadas</h3>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Word</span>
+            </div>
+
+            <h3>Aprendizaje</h3>
+
+            <p>
+                Este proyecto me permitió conocer el proceso de
+                desarrollo de un sitio web, trabajar en equipo y
+                fortalecer mis habilidades de organización,
+                documentación y diseño.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- VENTANA 2: CONFIGURACIÓN DE REDES -->
+    <div id="redes-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal"
+                    onclick="closeModal('redes-modal')"
+                    aria-label="Cerrar ventana">
+                &times;
+            </button>
+
+            <h2>Prácticas de configuración de redes</h2>
+
+            <p>
+                Realización de prácticas académicas enfocadas en
+                la configuración y comprensión del funcionamiento
+                de redes de computadoras mediante Cisco Packet Tracer.
+            </p>
+
+            <h3>Objetivo de las prácticas</h3>
+
+            <p>
+                Aplicar conocimientos de redes mediante la
+                configuración de dispositivos y el establecimiento
+                de comunicación entre diferentes equipos.
+            </p>
+
+            <h3>Actividades realizadas</h3>
+
+            <ul>
+                <li>Configuración básica de routers.</li>
+                <li>Configuración de switches.</li>
+                <li>Asignación de direcciones IP.</li>
+                <li>Configuración de parámetros de red.</li>
+                <li>Realización de pruebas de conectividad.</li>
+                <li>Diseño y documentación de topologías de red.</li>
+            </ul>
+
+            <h3>Herramientas utilizadas</h3>
+
+            <div class="tags">
+                <span>Cisco Packet Tracer</span>
+                <span>Routers</span>
+                <span>Switches</span>
+                <span>Direccionamiento IP</span>
+            </div>
+
+            <h3>Aprendizaje</h3>
+
+            <p>
+                Estas prácticas me permitieron reforzar mis
+                conocimientos sobre redes, comprender la
+                comunicación entre dispositivos y desarrollar
+                habilidades básicas de configuración y solución
+                de problemas de conectividad.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- VENTANA 3: MÁQUINAS VIRTUALES -->
+    <div id="virtuales-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal"
+                    onclick="closeModal('virtuales-modal')"
+                    aria-label="Cerrar ventana">
+                &times;
+            </button>
+
+            <h2>Prácticas con máquinas virtuales</h2>
+
+            <p>
+                Proyecto académico enfocado en el uso de máquinas
+                virtuales para realizar actividades de administración
+                de sistemas operativos y configuración de servicios
+                dentro de entornos virtualizados.
+            </p>
+
+            <h3>Objetivo de las prácticas</h3>
+
+            <p>
+                Reforzar conocimientos sobre sistemas operativos,
+                administración básica de servidores y configuración
+                de servicios mediante el uso de máquinas virtuales.
+            </p>
+
+            <h3>Actividades realizadas</h3>
+
+            <ul>
+                <li>
+                    Trabajo con entornos de máquinas virtuales
+                    utilizando Windows Server y Ubuntu Server.
+                </li>
+                <li>
+                    Administración básica de los sistemas
+                    operativos Windows y Ubuntu.
+                </li>
+                <li>Creación y administración de usuarios.</li>
+                <li>Activación y configuración del protocolo SFTP.</li>
+                <li>
+                    Trabajo con servicios de red y administración
+                    de servidores.
+                </li>
+                <li>
+                    Realización de pruebas de funcionamiento
+                    de los servicios configurados.
+                </li>
+            </ul>
+
+            <h3>Herramientas y tecnologías utilizadas</h3>
+
+            <div class="tags">
+                <span>Máquinas virtuales</span>
+                <span>Ubuntu Server</span>
+                <span>Windows Server</span>
+                <span>SFTP</span>
+                <span>SSH</span>
+                <span>Administración de sistemas</span>
+            </div>
+
+            <h3>Aprendizaje</h3>
+
+            <p>
+                Estas prácticas me permitieron reforzar mis
+                conocimientos sobre administración de sistemas
+                operativos, configuración de servicios y manejo
+                de entornos virtualizados, comprendiendo la
+                importancia de las máquinas virtuales para
+                realizar pruebas y actividades de aprendizaje.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- VENTANA 4: VIDEOJUEGO 2D -->
+    <div id="videojuego-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal"
+                    onclick="closeModal('videojuego-modal')"
+                    aria-label="Cerrar ventana">
+                &times;
+            </button>
+
+            <h2>Desarrollo de videojuego 2D</h2>
+
+            <p>
+                Proyecto académico de desarrollo de un videojuego
+                en dos dimensiones utilizando el motor Godot.
+            </p>
+
+            <h3>Objetivo del proyecto</h3>
+
+            <p>
+                Desarrollar un videojuego que permita aplicar
+                conocimientos de programación, lógica y diseño
+                de interacciones dentro de un entorno digital.
+            </p>
+
+            <h3>Actividades realizadas</h3>
+
+            <ul>
+                <li>Creación y organización de escenas.</li>
+                <li>Configuración de personajes.</li>
+                <li>Implementación de movimiento.</li>
+                <li>Configuración de interacciones.</li>
+                <li>Implementación de elementos del juego.</li>
+                <li>Pruebas de funcionamiento.</li>
+            </ul>
+
+            <h3>Herramientas utilizadas</h3>
+
+            <div class="tags">
+                <span>Godot</span>
+                <span>Programación</span>
+                <span>Videojuegos 2D</span>
+            </div>
+
+            <h3>Aprendizaje</h3>
+
+            <p>
+                Este proyecto me permitió conocer el funcionamiento
+                de un motor de videojuegos, desarrollar lógica de
+                programación y comprender la organización de
+                elementos dentro de un videojuego.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Andrea Guadalupe Castro Gomez.
+            Todos los derechos reservados.
+        </p>
+
+        <p>
+            Portafolio Profesional | Ingeniería en Sistemas Computacionales
+        </p>
+
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
